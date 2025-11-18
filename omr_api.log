@@ -1,0 +1,127 @@
+2025-11-11 09:49:49,114 - omr_api - INFO - Created static directory
+2025-11-11 09:49:50,263 - omr_api - INFO - Created static directory
+2025-11-11 09:49:50,383 - omr_api - INFO - Created static directory
+2025-11-11 09:49:50,394 - omr_api - INFO - Starting OMR API Server...
+2025-11-11 09:49:50,394 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_pf1ysbe3
+2025-11-11 09:49:50,422 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-11 09:50:44,230 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-11 09:50:44,235 - omr_api - INFO - Cleaned up temporary directory
+2025-11-11 10:02:05,209 - omr_api - INFO - Created static directory
+2025-11-11 10:02:06,022 - omr_api - INFO - Created static directory
+2025-11-11 10:02:06,107 - omr_api - INFO - Created static directory
+2025-11-11 10:02:06,113 - omr_api - INFO - Starting OMR API Server...
+2025-11-11 10:02:06,113 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_s7tocrnt
+2025-11-11 10:02:06,121 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-11 10:02:14,570 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-11 10:02:14,571 - omr_api - INFO - Cleaned up temporary directory
+2025-11-11 10:07:01,229 - omr_api - INFO - Created static directory
+2025-11-11 10:07:01,236 - omr_api - INFO - Starting OMR API Server...
+2025-11-11 10:07:01,238 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_sy8gitvy
+2025-11-11 10:07:01,246 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-11 10:13:28,231 - omr_api - INFO - Processing started - ID: 20b092de, File: OMR-Sheet-100-Questions.png, Has Answer Key: False
+2025-11-11 10:13:28,323 - omr_api - INFO - Starting OMR processing for 20b092de with default answer key
+2025-11-11 10:13:28,730 - omr_api - ERROR - Unexpected error processing 20b092de: No answer key provided and no default answer key available
+Traceback (most recent call last):
+  File "C:\Users\Asad\OneDrive\Desktop\app2\main.py", line 315, in process_omr_sheet
+    results = omr_processor.process_image(
+  File "C:\Users\Asad\OneDrive\Desktop\app2\omr\run_omr.py", line 78, in process_image
+    raise ValueError("No answer key provided and no default answer key available")
+ValueError: No answer key provided and no default answer key available
+2025-11-11 10:13:28,732 - omr_api - WARNING - HTTPException 500: Internal server error: No answer key provided and no default answer key available - Path: /process
+2025-11-11 10:13:33,868 - omr_api - INFO - Processing started - ID: 3b27b43c, File: OMR-Sheet-100-Questions.png, Has Answer Key: False
+2025-11-11 10:13:33,963 - omr_api - INFO - Starting OMR processing for 3b27b43c with default answer key
+2025-11-11 10:13:34,354 - omr_api - ERROR - Unexpected error processing 3b27b43c: No answer key provided and no default answer key available
+Traceback (most recent call last):
+  File "C:\Users\Asad\OneDrive\Desktop\app2\main.py", line 315, in process_omr_sheet
+    results = omr_processor.process_image(
+  File "C:\Users\Asad\OneDrive\Desktop\app2\omr\run_omr.py", line 78, in process_image
+    raise ValueError("No answer key provided and no default answer key available")
+ValueError: No answer key provided and no default answer key available
+2025-11-11 10:13:34,355 - omr_api - WARNING - HTTPException 500: Internal server error: No answer key provided and no default answer key available - Path: /process
+2025-11-11 10:36:07,001 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-11 10:36:07,001 - omr_api - INFO - Cleaned up temporary directory
+2025-11-11 10:53:04,090 - omr_api - INFO - Created static directory
+2025-11-11 10:53:04,909 - omr_api - INFO - Created static directory
+2025-11-11 10:53:04,999 - omr_api - INFO - Created static directory
+2025-11-11 10:53:04,999 - omr_api - INFO - Starting OMR API Server...
+2025-11-11 10:53:04,999 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_eb95am5n
+2025-11-11 10:53:05,022 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 08:58:36,020 - omr_api - INFO - Created static directory
+2025-11-12 08:58:36,881 - omr_api - INFO - Created static directory
+2025-11-12 08:58:37,005 - omr_api - INFO - Created static directory
+2025-11-12 08:58:37,015 - omr_api - INFO - Starting OMR API Server...
+2025-11-12 08:58:37,017 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_hwbnk4wn
+2025-11-12 08:58:37,057 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 08:58:41,226 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-12 08:58:41,228 - omr_api - INFO - Cleaned up temporary directory
+2025-11-12 09:12:25,141 - omr_api - INFO - Created static directory
+2025-11-12 09:12:26,237 - omr_api - INFO - Created static directory
+2025-11-12 09:12:26,337 - omr_api - INFO - Created static directory
+2025-11-12 09:12:26,351 - omr_api - INFO - Starting OMR API Server...
+2025-11-12 09:12:26,352 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_naxhzmr1
+2025-11-12 09:12:26,361 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 09:15:09,313 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-12 09:15:09,314 - omr_api - INFO - Cleaned up temporary directory
+2025-11-12 09:18:50,202 - omr_api - INFO - Created static directory
+2025-11-12 09:18:51,292 - omr_api - INFO - Created static directory
+2025-11-12 09:18:51,391 - omr_api - INFO - Created static directory
+2025-11-12 09:18:51,401 - omr_api - INFO - Starting OMR API Server...
+2025-11-12 09:18:51,406 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_artdj9rq
+2025-11-12 09:18:51,416 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 09:22:26,740 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-12 09:22:26,741 - omr_api - INFO - Cleaned up temporary directory
+2025-11-12 09:50:39,901 - omr_api - INFO - Created static directory
+2025-11-12 09:50:40,896 - omr_api - INFO - Created static directory
+2025-11-12 09:50:41,000 - omr_api - INFO - Created static directory
+2025-11-12 09:50:41,011 - omr_api - INFO - Starting OMR API Server...
+2025-11-12 09:50:41,012 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_3x5wa4ff
+2025-11-12 09:50:41,025 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 09:53:58,390 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-12 09:53:58,392 - omr_api - INFO - Cleaned up temporary directory
+2025-11-12 10:10:34,236 - omr_api - INFO - Created static directory
+2025-11-12 10:10:35,199 - omr_api - INFO - Created static directory
+2025-11-12 10:10:35,308 - omr_api - INFO - Created static directory
+2025-11-12 10:10:35,325 - omr_api - INFO - Starting OMR API Server...
+2025-11-12 10:10:35,327 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_7nug3ush
+2025-11-12 10:10:35,338 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 10:15:06,850 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-12 10:15:06,850 - omr_api - INFO - Cleaned up temporary directory
+2025-11-12 10:30:13,801 - omr_api - INFO - Created static directory
+2025-11-12 10:30:14,924 - omr_api - INFO - Created static directory
+2025-11-12 10:30:15,021 - omr_api - INFO - Created static directory
+2025-11-12 10:30:15,032 - omr_api - INFO - Starting OMR API Server...
+2025-11-12 10:30:15,036 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_qqa5umho
+2025-11-12 10:30:15,047 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-12 10:41:13,578 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-12 10:41:13,580 - omr_api - INFO - Cleaned up temporary directory
+2025-11-15 10:09:16,191 - omr_api - INFO - Created static directory
+2025-11-15 10:09:17,582 - omr_api - INFO - Created static directory
+2025-11-15 10:09:17,789 - omr_api - INFO - Created static directory
+2025-11-15 10:09:17,806 - omr_api - INFO - Starting OMR API Server...
+2025-11-15 10:09:17,810 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_x7d_u7_0
+2025-11-15 10:09:17,860 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-15 10:16:58,997 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-15 10:16:58,997 - omr_api - INFO - Cleaned up temporary directory
+2025-11-15 10:18:00,362 - omr_api - INFO - Created static directory
+2025-11-15 10:18:02,281 - omr_api - INFO - Created static directory
+2025-11-15 10:18:02,469 - omr_api - INFO - Created static directory
+2025-11-15 10:18:02,496 - omr_api - INFO - Starting OMR API Server...
+2025-11-15 10:18:02,499 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_ogot8hyt
+2025-11-15 10:18:02,517 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-15 10:20:35,133 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-15 10:20:35,138 - omr_api - INFO - Cleaned up temporary directory
+2025-11-15 11:16:01,436 - omr_api - INFO - Created static directory
+2025-11-15 11:16:02,352 - omr_api - INFO - Created static directory
+2025-11-15 11:16:02,436 - omr_api - INFO - Created static directory
+2025-11-15 11:16:02,453 - omr_api - INFO - Starting OMR API Server...
+2025-11-15 11:16:02,456 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_x_981c_9
+2025-11-15 11:16:02,486 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-15 11:16:11,595 - omr_api - INFO - Shutting down OMR API Server...
+2025-11-15 11:16:11,596 - omr_api - INFO - Cleaned up temporary directory
+2025-11-16 10:36:49,048 - omr_api - INFO - Created static directory
+2025-11-16 10:36:50,020 - omr_api - INFO - Created static directory
+2025-11-16 10:36:50,169 - omr_api - INFO - Created static directory
+2025-11-16 10:36:50,180 - omr_api - INFO - Starting OMR API Server...
+2025-11-16 10:36:50,182 - omr_api - INFO - Created temporary directory: C:\Users\Asad\AppData\Local\Temp\omr_temp_6rxqsam1
+2025-11-16 10:36:50,210 - omr_api - INFO - OMR Processor initialized successfully
+2025-11-16 10:58:28,298 - omr_api - INFO - Cleanup completed: 3 files removed

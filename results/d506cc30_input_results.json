@@ -1,0 +1,493 @@
+{
+  "summary": {
+    "score": 0,
+    "total_questions": 60,
+    "correct_answers": 0,
+    "incorrect_answers": 60,
+    "multiple_answers": 0,
+    "no_answers": 60,
+    "percentage": 0.0
+  },
+  "detailed_breakdown": {
+    "Q1": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q2": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q3": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q4": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q5": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q6": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q7": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q8": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q9": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q10": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q11": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q12": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q13": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q14": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q15": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q16": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q17": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q18": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q19": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q20": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q21": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q22": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q23": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q24": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q25": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q26": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q27": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q28": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q29": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q30": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q31": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q32": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q33": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q34": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q35": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q36": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q37": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q38": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q39": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q40": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q41": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q42": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q43": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q44": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q45": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q46": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q47": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q48": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q49": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q50": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q51": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q52": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q53": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q54": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q55": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q56": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q57": {
+      "correct_answer": "A",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q58": {
+      "correct_answer": "B",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q59": {
+      "correct_answer": "C",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    },
+    "Q60": {
+      "correct_answer": "D",
+      "student_answer": null,
+      "is_correct": false,
+      "filled_options": [],
+      "confidences": {},
+      "handling_method": "none"
+    }
+  }
+}
